@@ -294,7 +294,7 @@
     </div>
 
     <footer>
-      <div>&copy; 2026 Shafra Film Studio (@ShafraFilm). All rights reserved.</div>
+      <div>&copy; 2026 Shafra Film — Operated by Shafra Film Digital Media. All rights reserved.</div>
       <div style="display:flex; gap:16px;">
         <a href="terms.html">Terms of Service</a>
         <a href="privacy.html">Privacy Policy</a>
@@ -304,7 +304,7 @@
   </div>
 
   <script>
-    const CLIENT_KEY_DEFAULT = "awngwud2lgldzgbk";
+    const CLIENT_KEY_DEFAULT = "sbaw9nsf078n0y5o1f";
     const REDIRECT_URI = window.location.origin + window.location.pathname.replace(/[^/]*$/, "") + "callback.html";
 
     const state = {
@@ -326,6 +326,7 @@
       el("creatorSub").textContent = `Max video duration: ${creatorInfo.max_video_post_duration_sec}s • Direct Post ready`;
       el("connBadge").textContent = "Connected";
       el("connBadge").className = "badge badge-ok";
+      el("btnLoginTikTok").style.display = "none";
       el("btnDisconnect").style.display = "inline-flex";
 
       const sel = el("privacySelect");
