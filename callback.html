@@ -40,6 +40,7 @@
     <pre id="out">Checking URL parameters...</pre>
     <div class="actions">
       <a id="btnContinue" class="btn btn-primary" href="index.html">Open Publisher Studio</a>
+      <a id="btnAnalytics" class="btn btn-secondary" href="index.html?tab=analytics">Open Creator Analytics</a>
       <button id="btnCopy" class="btn btn-secondary" type="button">Copy Full Callback URL</button>
     </div>
   </div>
@@ -56,9 +57,10 @@
     } else if (code) {
       sessionStorage.setItem("shafra_tt_code", code);
       document.getElementById("title").textContent = "TikTok Account Connected Successfully";
-      document.getElementById("desc").textContent = "Granted scopes: " + (scopes || "user.info.basic, video.publish, video.upload");
+      document.getElementById("desc").textContent = "Granted scopes: " + (scopes || "user.info.basic, user.info.stats, video.list, video.publish, video.upload");
       document.getElementById("out").textContent = window.location.href;
       document.getElementById("btnContinue").href = "index.html?code=" + encodeURIComponent(code);
+      document.getElementById("btnAnalytics").href = "index.html?code=" + encodeURIComponent(code) + "&tab=analytics";
     } else {
       document.getElementById("title").textContent = "Shafra Film OAuth Redirect Endpoint";
       document.getElementById("desc").textContent = "This URL handles TikTok Login Kit OAuth 2.0 redirects for Shafra Film Studio.";

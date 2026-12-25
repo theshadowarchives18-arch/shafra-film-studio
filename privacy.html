@@ -40,7 +40,7 @@
         <img src="logo.png" alt="Shafra Film App Icon" width="56" height="56" />
         <div>
           <div class="brand-title">Shafra Film</div>
-          <div class="brand-sub">Creator Video Publishing Platform for Independent Film &amp; Media Creators</div>
+          <div class="brand-sub">Creator Video Publishing &amp; Analytics Platform for Independent Film &amp; Media Creators</div>
         </div>
       </a>
       <nav>
@@ -51,7 +51,7 @@
     </header>
     <div class="box">
       <h1>Privacy Policy — Shafra Film</h1>
-      <div class="meta">Effective Date: December 18, 2026 &middot; Application Name: Shafra Film &middot; Operator: Shafra Film Digital Media (Mohamed Helmy)</div>
+      <div class="meta">Effective Date: December 25, 2026 &middot; Application Name: Shafra Film &middot; Operator: Shafra Film Digital Media (Mohamed Helmy)</div>
 
       <h2>1. Scope &amp; Definitions</h2>
       <p>
@@ -60,26 +60,29 @@
         (<a href="https://theshadowarchives18-arch.github.io/shafra-film-studio/">https://theshadowarchives18-arch.github.io/shafra-film-studio/</a>).
       </p>
       <ul>
-        <li><strong>"Shafra Film"</strong> or <strong>"the App"</strong> refers to the <strong>Shafra Film</strong> creator video publishing web application.</li>
+        <li><strong>"Shafra Film"</strong> or <strong>"the App"</strong> refers to the <strong>Shafra Film</strong> creator video publishing and analytics web application.</li>
         <li><strong>"We"</strong>, <strong>"us"</strong>, and <strong>"our"</strong> refer to <strong>Shafra Film Digital Media</strong>, operated by Mohamed Helmy, the independent developer and data controller responsible for <strong>Shafra Film</strong>.</li>
         <li><strong>"You"</strong> or <strong>"User"</strong> refers to any creator, editor, or filmmaker using <strong>Shafra Film</strong>.</li>
       </ul>
       <p>
-        We respect your privacy and handle creator data strictly to enable user-initiated video publishing to TikTok via
-        official TikTok APIs. We never sell, rent, or trade user data to third parties.
+        We respect your privacy and handle creator data strictly to enable user-initiated video publishing and private
+        performance analytics on TikTok via official TikTok APIs. We never sell, rent, or trade user data to third parties.
       </p>
 
       <h2>2. Data We Access via TikTok OAuth 2.0</h2>
       <p>Only after your explicit consent through TikTok Login Kit, <strong>Shafra Film</strong> accesses the following minimal scopes:</p>
       <ul>
         <li><strong><code>user.info.basic</code>:</strong> Basic profile identifier (<code>open_id</code>), display name, and avatar URL to verify and display your connected creator profile inside <strong>Shafra Film</strong>.</li>
+        <li><strong><code>user.info.stats</code>:</strong> Read-only aggregate profile metrics (<code>follower_count</code>, <code>following_count</code>, <code>likes_count</code>, and <code>video_count</code>) displayed strictly inside the authenticated creator's private analytics view.</li>
+        <li><strong><code>video.list</code>:</strong> Read-only access to the creator's public TikTok videos and per-video engagement counters (<code>view_count</code>, <code>like_count</code>, <code>comment_count</code>, <code>share_count</code>) to review post performance inside <strong>Shafra Film</strong>.</li>
         <li><strong><code>video.upload</code> &amp; <code>video.publish</code>:</strong> Permission to query your TikTok publishing capabilities (<code>creator_info/query</code>) and upload or publish videos that you explicitly select, configure, and confirm inside <strong>Shafra Film</strong>.</li>
       </ul>
 
       <h2>3. How We Use and Store Data</h2>
       <ul>
-        <li>OAuth access and refresh tokens are kept strictly in encrypted session storage solely to execute creator-approved publishing actions and are never exposed in public repositories, client logs, or advertising systems.</li>
-        <li>Video files selected by you inside <strong>Shafra Film</strong> are transmitted directly to TikTok's official Content Posting API upload endpoints and are not shared with third-party data brokers or ad networks.</li>
+        <li>OAuth access and refresh tokens are kept strictly in encrypted session storage solely to execute creator-approved publishing and analytics read actions and are never exposed in public repositories, client logs, or advertising systems.</li>
+        <li>Analytics metrics retrieved via <code>user.info.stats</code> and <code>video.list</code> are fetched on demand for the authenticated creator's own performance review and are never shared with third-party data brokers or ad networks.</li>
+        <li>Video files selected by you inside <strong>Shafra Film</strong> are transmitted directly to TikTok's official Content Posting API upload endpoints.</li>
       </ul>
 
       <h2>4. Data Retention &amp; Deletion</h2>
